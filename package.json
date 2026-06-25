@@ -1,0 +1,30 @@
+{
+  "name": "whizardry",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "npx electron-builder -mwl"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^29.1.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.ripplemaker.whizardry",
+    "productName": "Electron Whiz",
+    "icon": "icon.png",
+    "files": [
+      "index.js",
+      "preload.js",
+      "dist/**/*",
+      "public/**/*"
+    ]
+  }
+}
